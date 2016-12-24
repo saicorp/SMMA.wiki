@@ -109,7 +109,7 @@ var service = STORE | FACE_DETECTION;
 ```
 
 ### Example
-* JavaScript
+* (JavaScript)[../Backend-[JS]]
 * PHP
 * Python
 * Java
