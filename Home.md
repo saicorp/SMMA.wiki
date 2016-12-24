@@ -44,7 +44,7 @@ On the client you should record the video and send it to SMMA server using WebSo
 [WebApp](https://178.33.39.189:9001/) must work either on desktop or mobile.
 
 ### Example
-* JavaScript
+* [JavaScript](../Authentication-[JS])
 * Android
 
 ## Backend
