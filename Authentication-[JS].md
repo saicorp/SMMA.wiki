@@ -1,4 +1,4 @@
-First, look at our [test client](https://178.33.39.189:9001/), here we review hot it works.
+First, look at our [test client](https://178.33.39.189:9001/), here we review how it works.
 
 ```javascript
 // Ask user to take camera control
@@ -22,7 +22,7 @@ navigator.mediaDevices.getUserMedia({
     // We set it to 2500 milliseconds, but resulting video will contain about 25-30 frames
     var duration = 2500;
 
-    // Set duration and regording stopped callbalck
+    // Set duration and recording stopped callbalck
     recordRTC.setRecordingDuration(duration).onRecordingStopped(function (url) {
         // Fist of all, we should stop getting video from camera
         stream.getVideoTracks()[0].stop();
@@ -57,7 +57,7 @@ navigator.mediaDevices.getUserMedia({
         };
     });
 
-    // Now, then all is setted up correctly, we can start the recording
+    // Now, then all is set up correctly, we can start the recording
     recordRTC.startRecording();
 });
 ```
