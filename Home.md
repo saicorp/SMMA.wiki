@@ -102,7 +102,8 @@ var FACE_DETECTION = 0x04;
 var MASK_DETECTION = 0x08;
 var FACE_IDENTIFICATION = 0x10;
 
-//So, for example, if we want STORE and FACE_DETECTION services resulting service will look like:
+// So, for example, if we want STORE and FACE_DETECTION services
+// resulting service will look like:
 var service = STORE | FACE_DETECTION;
 // service == 5
 ```
