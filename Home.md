@@ -94,17 +94,21 @@ You can change default status or enable/disable your account. You can't use `0` 
 ### How to code desired service?
 **JS**
 ```javascript
-// Bit description:
-var STORE = 0x01;
-var HASH = 0x02;
-var FACE_DETECTION = 0x04;
-var MASK_DETECTION = 0x08;
-var FACE_IDENTIFICATION = 0x10;
+"use strict"
+
+var SMMAService = {
+    STORE: 0x01,
+    HASH: 0x02,
+    FACE_DETECTION: 0x04,
+    MASK_DETECTION: 0x08,
+    FACE_IDENTIFICATION: 0x10,
+};
 
 // So, for example, if we want STORE and FACE_DETECTION services
 // resulting service will look like:
-var service = STORE | FACE_DETECTION;
-// service == 5
+let desired_service = SMMAService.STORE | SMMAService.FACE_DETECTION;
+
+console.log(desired_service);
 ```
 
 ### Example
