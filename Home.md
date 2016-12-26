@@ -92,10 +92,7 @@ You can disable authentication for API keys. Required fields:
 You can change default status or enable/disable your account. You can't use `0` as service.
 
 ### How to code desired service?
-**JS**
 ```javascript
-"use strict"
-
 var SMMAService = {
     STORE: 0x01,
     HASH: 0x02,
