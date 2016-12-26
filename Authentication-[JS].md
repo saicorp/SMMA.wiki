@@ -62,4 +62,4 @@ navigator.mediaDevices.getUserMedia({
 });
 ```
 
-Feel free to do whatever you want: record video any time you want.
+Feel free to do whatever you want: record video any time you want, etc.
