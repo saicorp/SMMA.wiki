@@ -45,7 +45,6 @@ On the client you should record the video and send it to SMMA server using WebSo
 
 ### Example
 * [JavaScript](Authentication-[JS])
-* Android
 
 ## Backend
 
@@ -111,6 +110,5 @@ var service = STORE | FACE_DETECTION;
 ### Example
 * [JavaScript](Backend-[JS])
 * [PHP](Backend-[PHP])
-* Python
+* [Python](Backend-[Python])
 * [D](Backend-[D])
-* Java
