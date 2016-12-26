@@ -1,1 +1,1 @@
-[![SAI](https://avatars3.githubusercontent.com/u/23034343?v=3&s=42)**Systems of Artificial Intelligence**](itsai.org)
+[![SAI](https://avatars3.githubusercontent.com/u/23034343?v=3&s=42)**Systems of Artificial Intelligence**](https://itsai.org)
