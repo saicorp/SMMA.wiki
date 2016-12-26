@@ -19,7 +19,8 @@ navigator.mediaDevices.getUserMedia({
 
     recordRTC.initRecorder();
 
-    // We set it to 2500 milliseconds, but resulting video will contain about 25-30 frames
+    // We set it to 2500 milliseconds, but resulting video
+    // will contain about 25-30 frames
     var duration = 2500;
 
     // Set duration and recording stopped callbalck
