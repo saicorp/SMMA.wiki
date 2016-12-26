@@ -61,3 +61,5 @@ navigator.mediaDevices.getUserMedia({
     recordRTC.startRecording();
 });
 ```
+
+Feel free to do whatever you want: record video any time you want.
