@@ -1,4 +1,4 @@
-* [Main](https://github.com/saicorp/SMMA/wiki)
+* [Home](https://github.com/saicorp/SMMA/wiki)
 * Authentication
    * [JavaScript](https://github.com/saicorp/SMMA/wiki/Authentication-[JS])
 * Backend
