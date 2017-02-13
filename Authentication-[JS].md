@@ -63,4 +63,9 @@ navigator.mediaDevices.getUserMedia({
 });
 ```
 
+Download and put [RecordRTC.js](https://raw.githubusercontent.com/muaz-khan/RecordRTC/master/RecordRTC.min.js) to your static folder and add this line to your page:
+```html
+<script src="RecordRTC.min.js"></script>
+```
+
 Feel free to do whatever you want: record video any time you want, etc.
