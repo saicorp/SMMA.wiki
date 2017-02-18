@@ -64,7 +64,7 @@ Field description:
 *  **key** — this is key, that allows you to perform such operations, 32 characters length;
 *  **operation** — describes operation you want to perform;
 *  **count** — this field related to add operation, describing how many keys we want to generate;
-*  **service** — for the keys encoded as bit fields. 0 if for default service (which is set for your account).
+*  **service** — for the keys encoded as bit fields. 0 is for default service (which is set for your account).
 
 Possible answer will look like that:
 ```json5
