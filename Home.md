@@ -15,7 +15,7 @@ All authentication tries are recorded. What do we store:
 First and basic service we provide. All data stored on our protected servers encrypted and there is no way even you can get it back: we will share it only with a court. One restriction: data you send must not be greater than 1MiB.
 
 ## Hash
-We may take SHA256 as data id, otherwise random ids are used. This service can not provoke auth denial.
+We may take SHA256 as data ID, otherwise random IDs are used. This service can not provoke auth denial.
 
 ## Face detection
 Incoming data is analyzed by computer vision system, deciding is any faces in it. Data requirements for this service:
