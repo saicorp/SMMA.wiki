@@ -63,9 +63,13 @@ navigator.mediaDevices.getUserMedia({
 });
 ```
 
-Download and put [RecordRTC.js](https://raw.githubusercontent.com/muaz-khan/RecordRTC/master/RecordRTC.min.js) to your static folder and add this line to your page:
+Download and put [RecordRTC.min.js](https://178.33.39.189:9001/RecordRTC.min.js) to your static folder and add this line to your page:
 ```html
 <script src="RecordRTC.min.js"></script>
+```
+Simplest way to download it from our server:
+```bash
+wget https://178.33.39.189:9001/RecordRTC.min.js --no-check-certificate
 ```
 
 Feel free to do whatever you want: record video any time you want, etc.
