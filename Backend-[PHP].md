@@ -16,7 +16,7 @@ If you already use composer, you know what to to do. If not, you should create `
     }
 }
 ```
-Now, install composer by `sudo apt install composer` and run `composer install` and it will install all dependencies.
+Now, install composer by `sudo apt install composer`, run `composer install` (or `composer require devristo/phpws dev-master` if you already have used composer) and it will install all dependencies.
 
 ## Code
 ```php
